@@ -32,7 +32,7 @@ SELECT students.name, students.email, courses.title
 FROM    enrollments
 JOIN    students  ON  enrollments.student_id  =  students.id
 JOIN    courses  ON  enrollments.course_id   =  courses.id
-WHERE   passed
+WHERE   passed;
 
 -- 3. Porcentaje de completado medio por instructor,
 --    ordenado de mayor a menor
