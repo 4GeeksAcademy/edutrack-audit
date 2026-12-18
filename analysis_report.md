@@ -11,7 +11,7 @@
 
 **Resultado:**
 
-|16 filas — todas las inscripciones con nombre del estudiante,
+16 filas — todas las inscripciones con nombre del estudiante,
 título del curso y % de completado. Giulia Romano no aparece porque no tiene
 ninguna inscripción (el INNER JOIN solo muestra coincidencias).
 
@@ -90,7 +90,7 @@ Pending assignment 0.00 (el curso UI/UX tiene 2 inscripciones con 0% de avance).
 
 **Consulta:** *(ver `queries.sql` — 5)*
 
-**Resultado:*** 1 fila, existe en el catálogo pero nadie se ha apuntado.
+**Resultado:1 fila, existe en el catálogo pero nadie se ha apuntado.
 
 | title           |
 | --------------- |
@@ -102,9 +102,9 @@ Pending assignment 0.00 (el curso UI/UX tiene 2 inscripciones con 0% de avance).
 
 **Consulta:** *(ver `queries.sql` — 6)*
 
-**Resultado:*Giulia Romano no aparece porque no tiene ninguna inscripción
+**Resultado:** 7 filas — todos los alumnos menos Giulia Romano. *Giulia no aparece porque no tiene ninguna inscripción.*
 
-|| name            | total_cursos |
+| name            | total_cursos |
 | --------------- | ------------ |
 | Pierre Dubois   | 2            |
 | Marco Rossi     | 2            |
